@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber Jefff</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+            background: url('fondo.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .container {
+            max-width: 380px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(255,255,255,0.9);
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #aaa;
+        }
+
+        .extras-box {
+            margin-top: 10px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .btn-wa {
+            background: #1ecf41;
+            color: white;
+        }
+
+        .btn-nequi {
+            background: #5e00ff;
+            color: white;
+        }
+
+        .gracias {
+            margin-top: 20px;
+            background: #dff7da;
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>💈 Barber Jefff 💈</h2>
+
+        <label>Nombre:</label>
+        <input type="text" id="nombre">
+
+        <label>Hora:</label>
+        <select id="hora">
+            <option value="8:00 AM">8:00 AM</option>
+            <option value="9:00 AM">9:00 AM</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="11:00 AM">11:00 AM</option>
+            <option value="1:00 PM">1:00 PM</option>
+            <option value="2:00 PM">2:00 PM</option>
+            <option value="3:00 PM">3:00 PM</option>
+            <option value="4:00 PM">4:00 PM</option>
+            <option value="5:00 PM">5:00 PM</option>
+        </select>
+
+        <label>Servicio:</label>
+        <select id="servicio">
+            <option value="Corte (5000)">Corte (5000)</option>
+            <option value="Corte a Domicilio (6000)">Corte a Domicilio (6000)</option>
+        </select>
+
+        <div class="extras-box">
+            <label>Extras:</label>
+            <input type="checkbox" id="cejas"> Cejas / Limpieza (+2000) <br>
+            <input type="checkbox" id="diseno"> Diseño (+1000)
+        </div>
+
+        <button class="btn btn-wa" onclick="enviarWhatsApp()">Reservar por WhatsApp</button>
+
+        <button class="btn btn-nequi" onclick="pagarNequi()">Pagar por Nequi</button>
+
+        <div class="gracias">
+            Gracias por elegirme. ¡Tu barbero de confianza!
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
